@@ -1,4 +1,2 @@
-require("style")
-require("configs.lazy")
-require("remap")
-require("menus")
+-- bootstrap lazy.nvim, LazyVim and your plugins
+require("config.lazy")
